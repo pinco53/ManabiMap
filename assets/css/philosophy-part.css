@@ -496,3 +496,13 @@
 .philosophy-part--usage .ep.ch2 .pull { border-left-color: #d9a94f; background: #d9a94f0c; }
 .philosophy-part--usage .kw { border-color: #d8739f44; background: #d8739f0b; }
 .philosophy-part--usage .ep.ch2 .kw { border-color: #a9c45f44; background: #a9c45f0b; }
+.philosophy-part--winter {
+  --ph-blue: #e8835f;
+  --ph-amber: #a9a0e0;
+}
+.philosophy-part--winter .ep.ch1 .ep-head { background: #e8835f08; }
+.philosophy-part--winter .ep.ch1 .pull { border-left-color: #e8835f; background: #e8835f0c; }
+.philosophy-part--winter .ep.ch2 .ep-head { background: #a9a0e008; }
+.philosophy-part--winter .ep.ch2 .pull { border-left-color: #e0b04f; background: #e0b04f0c; }
+.philosophy-part--winter .kw { border-color: #e8835f44; background: #e8835f0b; }
+.philosophy-part--winter .ep.ch2 .kw { border-color: #a9a0e044; background: #a9a0e00b; }
