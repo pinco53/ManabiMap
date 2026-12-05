@@ -526,3 +526,15 @@
 .philosophy-part--sprout .ep.ch2 .pull { border-left-color: #e8b04f; background: #e8b04f0c; }
 .philosophy-part--sprout .kw { border-color: #7cc57644; background: #7cc5760b; }
 .philosophy-part--sprout .ep.ch2 .kw { border-color: #e8b04f44; background: #e8b04f0b; }
+
+/* 東洋第4部：第一章（道元）は永平寺の杉と霧、第二章（親鸞）は夕焼けの浜辺と橙・藍 */
+.philosophy-part--kamakura {
+  --ph-blue: #b9c7b0;
+  --ph-amber: #f08a5d;
+}
+.philosophy-part--kamakura .ep.ch1 .ep-head { background: #b9c7b00d; }
+.philosophy-part--kamakura .ep.ch1 .pull { border-left-color: #b9c7b0; background: #b9c7b00c; }
+.philosophy-part--kamakura .ep.ch2 .ep-head { background: #f08a5d0d; }
+.philosophy-part--kamakura .ep.ch2 .pull { border-left-color: #f08a5d; background: #f08a5d0c; }
+.philosophy-part--kamakura .kw { border-color: #b9c7b044; background: #b9c7b00b; }
+.philosophy-part--kamakura .ep.ch2 .kw { border-color: #f08a5d44; background: #f08a5d0b; }
