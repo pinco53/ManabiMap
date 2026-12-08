@@ -538,3 +538,15 @@
 .philosophy-part--kamakura .ep.ch2 .pull { border-left-color: #f08a5d; background: #f08a5d0c; }
 .philosophy-part--kamakura .kw { border-color: #b9c7b044; background: #b9c7b00b; }
 .philosophy-part--kamakura .ep.ch2 .kw { border-color: #f08a5d44; background: #f08a5d0b; }
+
+/* 東洋第5部：第一章（朱子）は書院の夜と灯火の橙、第二章（王陽明）は貴州の山の霧と竹の翡翠緑 */
+.philosophy-part--neoconf {
+  --ph-blue: #e8a25a;
+  --ph-amber: #6fb59a;
+}
+.philosophy-part--neoconf .ep.ch1 .ep-head { background: #e8a25a0d; }
+.philosophy-part--neoconf .ep.ch1 .pull { border-left-color: #e8a25a; background: #e8a25a0c; }
+.philosophy-part--neoconf .ep.ch2 .ep-head { background: #6fb59a0d; }
+.philosophy-part--neoconf .ep.ch2 .pull { border-left-color: #6fb59a; background: #6fb59a0c; }
+.philosophy-part--neoconf .kw { border-color: #e8a25a44; background: #e8a25a0b; }
+.philosophy-part--neoconf .ep.ch2 .kw { border-color: #6fb59a44; background: #6fb59a0b; }
