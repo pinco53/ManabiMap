@@ -550,3 +550,15 @@
 .philosophy-part--neoconf .ep.ch2 .pull { border-left-color: #6fb59a; background: #6fb59a0c; }
 .philosophy-part--neoconf .kw { border-color: #e8a25a44; background: #e8a25a0b; }
 .philosophy-part--neoconf .ep.ch2 .kw { border-color: #6fb59a44; background: #6fb59a0b; }
+
+/* 東洋第6部：第一章（西田幾多郎）は北陸の冬の青灰と雪、第二章（和辻哲郎）は奈良の古寺の朱 */
+.philosophy-part--kyoto {
+  --ph-blue: #7f9bb5;
+  --ph-amber: #d0623f;
+}
+.philosophy-part--kyoto .ep.ch1 .ep-head { background: #7f9bb50d; }
+.philosophy-part--kyoto .ep.ch1 .pull { border-left-color: #7f9bb5; background: #7f9bb50c; }
+.philosophy-part--kyoto .ep.ch2 .ep-head { background: #d0623f0d; }
+.philosophy-part--kyoto .ep.ch2 .pull { border-left-color: #d0623f; background: #d0623f0c; }
+.philosophy-part--kyoto .kw { border-color: #7f9bb544; background: #7f9bb50b; }
+.philosophy-part--kyoto .ep.ch2 .kw { border-color: #d0623f44; background: #d0623f0b; }
