@@ -562,3 +562,15 @@
 .philosophy-part--kyoto .ep.ch2 .pull { border-left-color: #d0623f; background: #d0623f0c; }
 .philosophy-part--kyoto .kw { border-color: #7f9bb544; background: #7f9bb50b; }
 .philosophy-part--kyoto .ep.ch2 .kw { border-color: #d0623f44; background: #d0623f0b; }
+
+/* 人物第1部：第一章は夜の寮の机ランプ（アンバー×紺）、第二章は火星の赤と鋼のグレー */
+.philosophy-part--musk {
+  --ph-blue: #e0a04a;
+  --ph-amber: #c4533a;
+}
+.philosophy-part--musk .ep.ch1 .ep-head { background: #e0a04a0d; }
+.philosophy-part--musk .ep.ch1 .pull { border-left-color: #e0a04a; background: #e0a04a0c; }
+.philosophy-part--musk .ep.ch2 .ep-head { background: #c4533a0d; }
+.philosophy-part--musk .ep.ch2 .pull { border-left-color: #c4533a; background: #c4533a0c; }
+.philosophy-part--musk .kw { border-color: #e0a04a44; background: #e0a04a0b; }
+.philosophy-part--musk .ep.ch2 .kw { border-color: #c4533a44; background: #c4533a0b; }
